@@ -1,0 +1,64 @@
+# Quarto build output
+_site/
+.quarto/
+_freeze/
+_publish/
+
+# R
+.Rhistory
+.RData
+.Rproj.user
+*.Rproj
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*~
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+.project
+.settings/
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# Node modules (if using npm/node tools)
+node_modules/
+package-lock.json
+
+# Build artifacts
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+
+/.quarto/
+**/*.quarto_ipynb

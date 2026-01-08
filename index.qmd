@@ -1,0 +1,83 @@
+---
+title: ""
+page-layout: full
+toc: false
+---
+
+::: {.hero-banner}
+# IDTReeS {.text-center}
+
+### Integrating Data science with Trees and Remote Sensing {.text-center .subtitle}
+:::
+
+![IDTReeS Overview](images/idtrees_front_page.png){fig-alt="IDTReeS project overview showing tree crown detection" style="width: 100%; max-width: 800px; margin: 2rem auto; display: block; border-radius: 8px;"}
+
+Understanding and managing forests is crucial to understanding and potentially mitigating the effects of climate change, invasive species, and shifting land use on natural systems and human society. However, collecting data on individual trees in the field is expensive and time consuming, which limits the scales at which this crucial data is collected. Combining large scale survey efforts with remotely sensed imagery from satellites, airplanes, and drones provide the potential to observe ecosystems at much larger scales than using field data alone.
+
+![Map of United States with National Ecological Observatory Network sites](images/site-and-scale-map.png){fig-alt="Map showing NEON sites across the United States with domain, site, and plot scale panels" style="width: 100%; max-width: 600px; margin: 2rem auto; display: block; border-radius: 8px;"}
+
+Our group works across scale from individual trees to the continent and incorporates a variety of field and remote sensing data including National Ecological Observatory Network (NEON; [neonscience.org](https://neonscience.org)) and USFS Forest Inventory and Analysis ([https://www.fia.fs.fed.us/](https://www.fia.fs.fed.us/)).
+
+## What we do:
+
+We are combining remote sensing imagery, large scale surveys, and data science methods, to help understand forests at scales from individual trees to entire continents. Our group will contribute to the following advancements (Read more about each of these aspects of our work on the Projects page):
+
+1. View 115 million tree predictions from [NEON](https://visualize.idtrees.org/) (select NEON Predictions)
+
+![NEON tree predictions visualization](images/screen1.png){fig-alt="Screenshot of NEON tree crown predictions interface" style="width: 100%; max-width: 560px; margin: 1.5rem auto; display: block; border-radius: 8px;"}
+
+2. Produce improved spatially explicit data on species and traits for ~50 million individual trees
+
+![Tree species and traits data](images/screen2.png){fig-alt="Visualization of spatially explicit tree species data" style="width: 100%; max-width: 580px; margin: 1.5rem auto; display: block; border-radius: 8px;"}
+
+3. Disentangle the importance of processes driving species distribution, abundance, and biodiversity across scales, including cross-scale interactions.
+
+![Biodiversity patterns across scales](images/fig5.png){fig-alt="Figure showing biodiversity patterns and species distribution" style="width: 100%; max-width: 530px; margin: 1.5rem auto; display: block; border-radius: 8px;"}
+
+4. Develop cross-scale models of tree structural traits and allometry that incorporate environmental variation and biological interactions
+
+![Tree structural traits and allometry](images/fig3.png){fig-alt="Figure showing tree structural traits models" style="width: 100%; max-width: 500px; margin: 1.5rem auto; display: block; border-radius: 8px;"}
+
+We are also actively producing data sets, code, and protocols to allow for other researchers to easily build from what we have done. See the Products page for more information.
+
+## Who we are:
+
+We are an interdisciplinary team of faculty and students based at the University of Florida, with post docs and researchers based across the US. Our combined expertise is in forest ecology, remote sensing, data science, machine learning, and modeling. Read more about our team members on the About Us page.
+
+::: {.callout-note icon=false}
+## Funding
+
+This research is supported by the National Science Foundation through grant 1926542 to E.P. White, S.A. Bohlman, A. Zare, D.Z. Wang, and A. Singh.
+:::
+
+---
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6}
+### Data Science Challenge
+
+A data science challenge using ecological data to scale up ecological patterns.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### NIST DSE Plant Identification
+
+NIST DSE Plant Identification with NEON Remote Sensing Data.
+:::
+:::
+
+---
+
+## Find Us
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6}
+**Address**
+Building 150, University of Florida, Gainesville, FL
+:::
+
+::: {.g-col-12 .g-col-md-6}
+**Email**
+[contact@weecology.org](mailto:contact@weecology.org)
+:::
+:::

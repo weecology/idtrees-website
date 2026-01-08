@@ -1,0 +1,352 @@
+[
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Produce improved spatially explicit data on species and traits for ~50 million individual trees in the National Ecological Observatory Network (NEON; neonscience.org) using advanced machine learning techniques.\nDisentangle the importance of processes driving species distribution, abundance, and biodiversity across scales, including cross-scale interactions.\nDevelop cross-scale models of tree structural traits and allometry that incorporate environmental variation and biological interactions to inform biomass estimation.\nAnalysis of OSBS – focus on single site."
+  },
+  {
+    "objectID": "results-2017.html",
+    "href": "results-2017.html",
+    "title": "2017 Competition Results",
+    "section": "",
+    "text": "The results of the 2017 competition have now been published as a paper collection. The main results are described in the central paper and the details are available in papers by the participants in the collection. The main score comparisons for the primary tasks are listed below."
+  },
+  {
+    "objectID": "results-2017.html#task-1-crown-delineation",
+    "href": "results-2017.html#task-1-crown-delineation",
+    "title": "2017 Competition Results",
+    "section": "Task 1: Crown Delineation",
+    "text": "Task 1: Crown Delineation\nTable 1. Scoring table. Participants have been ranked by the pairwise Jaccard Coefficient.\n\n\n\nTeam\nPairwise Jaccard Coefficient\n\n\n\n\nFEM\nBest Performance\n\n\n\nCongratulations to FEM group! They showed that the method 4 of Dalponte et al. 2015 (itcIMG of the itcSegment R package) was the best method out of the three applied to the dataset (Table 1)."
+  },
+  {
+    "objectID": "results-2017.html#task-2-crown-alignment",
+    "href": "results-2017.html#task-2-crown-alignment",
+    "title": "2017 Competition Results",
+    "section": "Task 2: Crown Alignment",
+    "text": "Task 2: Crown Alignment\nTable 2. Scoring table. Participants have been ranked by the trace of the prediction matrix, divided by the sum over the values in that matrix.\n\n\n\nTeam\nScore\n\n\n\n\nFEM\nBest Performance\n\n\n\nCongratulations to FEM group! They showed that the Euclidean distance between ground points and the ITCs, was the best method out of the two applied to the dataset (Table 2). The distance was calculated on four axes: X coordinate, Y coordinate, the height and the crown radius."
+  },
+  {
+    "objectID": "results-2017.html#task-3-species-classification",
+    "href": "results-2017.html#task-3-species-classification",
+    "title": "2017 Competition Results",
+    "section": "Task 3: Species Classification",
+    "text": "Task 3: Species Classification\nTable 3. Scoring table. Participants have been ranked by the cross entropy cost. Rank-1 Accuracy provided in the fourth column.\n\n\n\nTeam\nCross Entropy Cost\nRank-1 Accuracy\n\n\n\n\nStanfordCCB\nBest Performance\n-\n\n\n\nCongratulations to StanfordCCB group! They showed that a three step process was the best method applied to the data: (1) dimensionality reduction; (2) multi-label classification algorithms, and; (3) ensembles (Table 3)."
+  },
+  {
+    "objectID": "results-2017.html#paper-collection",
+    "href": "results-2017.html#paper-collection",
+    "title": "2017 Competition Results",
+    "section": "Paper Collection",
+    "text": "Paper Collection\nThe full results and methodological details are available in the published paper collection at PeerJ Collections."
+  },
+  {
+    "objectID": "segmentation.html",
+    "href": "segmentation.html",
+    "title": "Crown Delineation Task",
+    "section": "",
+    "text": "The delineation task of the IDTReeS Competition is to define the boundaries of individual tree crown objects (ITCs). Delineation is a common data science problem that involves locating objects or boundaries in images. In addition to being useful on its own, good delineation is often important for classification of objects within images. We are using the term delineation to highlight this task includes the detection of ITCs, and defining the boundary of ITCs. Other terms used in various ecology, forestry, remote sensing, and image processing fields include, segmentation, identification, and detection.\nIdentifying the position and size of individual trees from remote sensing is useful for understanding forest structure and an important first step in species classification. It is also a complex version of the common image delineation task because trees often overlap each other and look similar, and because the available data is heterogeneous, involving many bands, multiple resolutions, and point cloud height data.\nAll remote sensing data may be useful for the delineation task. LiDAR data provides information on the spatial variation in canopy height that may allow partitioning of crowns of neighboring trees with similar spectral signatures. Hyperspectral data allows development of spectral signatures to identify object categories (e.g. by assigning spectrally-similar categories to the same cluster). RGB photographs provide finer resolution information (0.10 x 0.10 m as opposed to 1.0 x 1.0 m for the hyperspectral data), which may be helpful to separate trees that are close to one another and to refine boundary placement."
+  },
+  {
+    "objectID": "segmentation.html#data-split",
+    "href": "segmentation.html#data-split",
+    "title": "Crown Delineation Task",
+    "section": "Data split",
+    "text": "Data split\nThe data will be split into datasets for training to develop models and testing to evaluate model performance (Table 2). In addition, since this competition will compare how well methods generalize to different forests, different data are provided for the OSBS, MLBS, and TALL sites."
+  },
+  {
+    "objectID": "segmentation.html#training-data",
+    "href": "segmentation.html#training-data",
+    "title": "Crown Delineation Task",
+    "section": "Training Data",
+    "text": "Training Data\nRemote sensing data, which includes the hyperspectral, LiDAR, and RGB photos, are provided for the training plots at the OSBS and MLBS sites. ITC data provided are spatial bounding boxes that define each ITC for all plots. The ITC data can be used in any way for developing delineation methods, whether that be directly for supervised methods, or indirectly by evaluating the output of unsupervised delineation method. Field data are provided for all ITCs. Since the TALL site is used as a test of how models apply to untrained sites, no TALL data is provided in the training data. Participants can use the train data for self-evaluation of their methods."
+  },
+  {
+    "objectID": "segmentation.html#test-data",
+    "href": "segmentation.html#test-data",
+    "title": "Crown Delineation Task",
+    "section": "Test Data",
+    "text": "Test Data\nRemote sensing data are provided for the testing plots at the OSBS, MLBS, and TALL sites. No ITC or field data are provided for these plots. Participants apply methods developed using the training data to the testing data."
+  },
+  {
+    "objectID": "segmentation.html#submission-data",
+    "href": "segmentation.html#submission-data",
+    "title": "Crown Delineation Task",
+    "section": "Submission Data",
+    "text": "Submission Data\nParticipants will submit the bounding boxes that delineate the spatial boundaries of ITCs in every 20 x 20 meter plot provided in the testing data.\nSubmission File:\n\nEsri “shapefile”: delin_subm.shp, delin_subm.shx, delin_sub.dbf\nOR CSV file with geometry defined using the WKT format: delin_subm.csv"
+  },
+  {
+    "objectID": "segmentation.html#performance-metrics",
+    "href": "segmentation.html#performance-metrics",
+    "title": "Crown Delineation Task",
+    "section": "Performance Metrics",
+    "text": "Performance Metrics\nThere are a few complications in detecting and delineating trees from remote sensing. First, hand-ITCs labelled on RGB images and their boundaries may not be perfectly overlapping with LiDAR or HSI data products; second, being produced remotely there is uncertainty in the quality of the ITC delineation itself. Third, delineations include a number of pixels that are not of the tree crown itself (for example soil, or even neighboring trees). The number of such pixels strongly depends on the orientation and shape of each crown. For this reason, we will measure performance in delineation by using the Rand index, a measure of the percentage of correct decisions made by the algorithm. Participants’ performance on each plot will be calculated using the Rand index. The Rand index will be used to provide a measure of similarity between two delineations of a plot (i.e., the similarity between the ground-truth and the submission). To account for small uncertainties and inaccuracies in the size of the ITC delineations, when we compute the Rand index, we will use a set of “halos” around each truth location during scoring.\n\nRand Index\nThe Rand index can be computed as follows:\nWhere a is the number of pairs of agreements between the results and the inner halo from the ground truth, b is the number of pairs of agreements in the area between the outer halo and edge halo in the ground truth and the results, c is the number of pairs of disagreements between the results and the portion between the outer and edge halo from the ground truth, and d are the number of pairs of disagreements between the results and the inner halo of the ground truth. The value of a can be interpreted as the number of true positive pairs and b as the true negative pairs, while c is the number of false positives, and d are false negative pairs.\nAn illustration of how crown delineations are scored. The green polygons represent individual tree crowns, the red box is the ground truth delineation, and the brown dashed box is the full 20 x 20 meter plot. Within the ground truth delineation is a pink box and this is the inner halo. Outside of the ground truth delineation is a purple box and this is the outer halo. The most outer blue box is the edge halo. The black box is a sample delineation. The true positives are shown in the yellow highlighted region (marked with an “a”). This is the intersection of the detection and the inner halo. The true negatives are the blue highlighted region (marked with a “b”). This is the difference between the edge halo and the outer halo and the detection. The false positives are in the orange highlighted region (marked with a “c”). This region shows the portion of the detection that is encompassed in the negative region between the edge and outer halo. The false negatives are in the teal highlighted region (marked with a “d”). This region shows the difference between the inner halo and what was detected in the outer halo.\nTo keep this score balanced, the inner and outer halos is set to be 10 cm within (1 pixel in the RGB imagery data) and outside of the ground truth, and the edge halo is computed so that the area between the edge and outer halo is the same size as that of the inner halo. Predicted bounding boxes that have no overlap with a ground truth bounding box will be given a score of 0.\n\n\nEvaluation Code\nCode for assessing this scoring is provided as a Python package with the following function used to assess the Rand score:\nScore = RandScore(CrownPredictions, GT)\nwhere GT is a numpy array with inner and outer halo locations for each crown and CrownPredictions is a numpy array where each row corresponds to a single crown, the first two columns correspond to the upper left pixel location of the crown bounding box and the second two columns correspond to the lower right pixel location of the crown bounding box (row, column).\nEach predicted bounding box is assigned to a ground truth bounding box based on the greatest overlap. In cases of ambiguity of correspondence between predicted crowns and crown locations in the ground truth, we will use the one-to-one mapping that provides the best score for the submission. This will be accomplished using the Hungarian assignment algorithm.\n\n\nIntersection over Union (IoU)\nWe will also calculate mean intersection over union scores (IoU), defined as the area of overlap between the ground-truth bounding box and predicted bounding box divided by the area of union. IoU is the most common metric of bounding box accuracy in object delineation, and ranges from 0 (no overlap) to 1 (perfect overlap). Since IoU does not allow for easy incorporation of an uncertainty “halo”, it will be used as a secondary score. The overall score for the delineation task is the average IoU for each plot (the IoU’s of all ITCs in a plot will be averaged).\nDiagram of Intersection over Union (IoU) metric used in the evaluation of delineation task submissions.\nThe overall score for this task is the average IoU for each plot (the IoU’s of all trees in a plot will be averaged). In cases of ambiguity of correspondence between predicted crowns and crown locations in the ground truth, we will use the one-to-one mapping that provides the best score for the submission. This will be accomplished using the Hungarian assignment algorithm."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Us",
+    "section": "",
+    "text": "Our interdisciplinary team has a range of expertise including remote sensing, computational ecology, forest ecology, data science and machine learning."
+  },
+  {
+    "objectID": "about.html#alina-zare",
+    "href": "about.html#alina-zare",
+    "title": "About Us",
+    "section": "Alina Zare",
+    "text": "Alina Zare\nAssociate Professor\nAlina Zare teaches and conducts research in the area of pattern recognition and machine learning at the University of Florida."
+  },
+  {
+    "objectID": "about.html#dylan-stewart",
+    "href": "about.html#dylan-stewart",
+    "title": "About Us",
+    "section": "Dylan Stewart",
+    "text": "Dylan Stewart\nDylan is a PhD student at the University of Florida supervised by Dr. Alina Zare interested in Machine Learning and Computer Vision."
+  },
+  {
+    "objectID": "about.html#stephanie-bohlman",
+    "href": "about.html#stephanie-bohlman",
+    "title": "About Us",
+    "section": "Stephanie Bohlman",
+    "text": "Stephanie Bohlman\nAssociate Professor\nStephanie Bohlman is an associate professor in the School of Forest Resources and Conservation at the University of Florida. She teaches and conducts research on forest ecology and remote sensing."
+  },
+  {
+    "objectID": "about.html#sarah-graves",
+    "href": "about.html#sarah-graves",
+    "title": "About Us",
+    "section": "Sarah Graves",
+    "text": "Sarah Graves\nSarah Graves manages a Master of Science Program in environmental remote sensing at the University of Wisconsin-Madison. Her Ph.D. was advised by Stephanie Bohlman."
+  },
+  {
+    "objectID": "about.html#ethan-white",
+    "href": "about.html#ethan-white",
+    "title": "About Us",
+    "section": "Ethan White",
+    "text": "Ethan White\nAssociate Professor\nEthn White is an Associate Professor, Dept. Wildlife Ecology & Conservation, University of Florida. He is a cofounder of the WEecology lab, and is interested in data-intensive questions in ecology, using large ecological datasets, advanced statistical/machine learning methods, and theoretical modeling to understand ecological patterns."
+  },
+  {
+    "objectID": "about.html#sergio-marconi",
+    "href": "about.html#sergio-marconi",
+    "title": "About Us",
+    "section": "Sergio Marconi",
+    "text": "Sergio Marconi\nSergio Marconi is currently a PhD student in Interdisciplinary Ecology at University of Florida. He is interesting in predicting functional patterns of vegetation, and is advised by Dr White."
+  },
+  {
+    "objectID": "about.html#ben-weinstein",
+    "href": "about.html#ben-weinstein",
+    "title": "About Us",
+    "section": "Ben Weinstein",
+    "text": "Ben Weinstein\nBen Weinstein is a Postdoc at the WEecology lab. Ben works on converting remote sensing data into ecological information and integrating this information into large scale models."
+  },
+  {
+    "objectID": "about.html#glenda-yenni",
+    "href": "about.html#glenda-yenni",
+    "title": "About Us",
+    "section": "Glenda Yenni",
+    "text": "Glenda Yenni\nProject Manager\nGlenda manages large collaborative projects for the WEecology lab."
+  },
+  {
+    "objectID": "about.html#daisy-zhe-wang",
+    "href": "about.html#daisy-zhe-wang",
+    "title": "About Us",
+    "section": "Daisy Zhe Wang",
+    "text": "Daisy Zhe Wang\nAssociate Professor\nDaisy Zhe Wang is an Associate Professor in the CISE department at the University of Florida, and directs the Data Science Research lab."
+  },
+  {
+    "objectID": "about.html#aditya-singh",
+    "href": "about.html#aditya-singh",
+    "title": "About Us",
+    "section": "Aditya Singh",
+    "text": "Aditya Singh\nAssistant Professor\nAditya Singh is an assistant professor of Remote Sensing in the Department of Agricultural and Biological Engineering at the University of Florida."
+  },
+  {
+    "objectID": "about.html#hyun-choi",
+    "href": "about.html#hyun-choi",
+    "title": "About Us",
+    "section": "Hyun Choi",
+    "text": "Hyun Choi\nHyun Choi is a computer science undergraduate student at the Data Science Research Lab at University of Florida."
+  },
+  {
+    "objectID": "about.html#ira-harmon",
+    "href": "about.html#ira-harmon",
+    "title": "About Us",
+    "section": "Ira Harmon",
+    "text": "Ira Harmon\nIra Harmon is a PhD student in computer science, interested in species classification on remote sensing data."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "IDTReeS",
+    "section": "",
+    "text": "Understanding and managing forests is crucial to understanding and potentially mitigating the effects of climate change, invasive species, and shifting land use on natural systems and human society. However, collecting data on individual trees in the field is expensive and time consuming, which limits the scales at which this crucial data is collected. Combining large scale survey efforts with remotely sensed imagery from satellites, airplanes, and drones provide the potential to observe ecosystems at much larger scales than using field data alone.\nOur group works across scale from individual trees to the continent and incorporates a variety of field and remote sensing data including National Ecological Observatory Network (NEON; neonscience.org) and USFS Forest Inventory and Analysis (https://www.fia.fs.fed.us/)."
+  },
+  {
+    "objectID": "index.html#what-we-do",
+    "href": "index.html#what-we-do",
+    "title": "IDTReeS",
+    "section": "What we do:",
+    "text": "What we do:\nWe are combining remote sensing imagery, large scale surveys, and data science methods, to help understand forests at scales from individual trees to entire continents. Our group will contribute to the following advancements (Read more about each of these aspects of our work on the Projects page):\n\nView 115 million tree predictions from NEON (select NEON Predictions)\n\n\n\n\nNEON tree predictions visualization\n\n\n\nProduce improved spatially explicit data on species and traits for ~50 million individual trees\n\n\n\n\nTree species and traits data\n\n\n\nDisentangle the importance of processes driving species distribution, abundance, and biodiversity across scales, including cross-scale interactions.\n\n\n\n\nBiodiversity patterns across scales\n\n\n\nDevelop cross-scale models of tree structural traits and allometry that incorporate environmental variation and biological interactions\n\n\n\n\nTree structural traits and allometry\n\n\nWe are also actively producing data sets, code, and protocols to allow for other researchers to easily build from what we have done. See the Products page for more information."
+  },
+  {
+    "objectID": "index.html#who-we-are",
+    "href": "index.html#who-we-are",
+    "title": "IDTReeS",
+    "section": "Who we are:",
+    "text": "Who we are:\nWe are an interdisciplinary team of faculty and students based at the University of Florida, with post docs and researchers based across the US. Our combined expertise is in forest ecology, remote sensing, data science, machine learning, and modeling. Read more about our team members on the About Us page.\n\n\n\n\n\n\nNoteFunding\n\n\n\nThis research is supported by the National Science Foundation through grant 1926542 to E.P. White, S.A. Bohlman, A. Zare, D.Z. Wang, and A. Singh.\n\n\n\n\n\nData Science Challenge\nA data science challenge using ecological data to scale up ecological patterns.\n\n\nNIST DSE Plant Identification\nNIST DSE Plant Identification with NEON Remote Sensing Data."
+  },
+  {
+    "objectID": "index.html#find-us",
+    "href": "index.html#find-us",
+    "title": "IDTReeS",
+    "section": "Find Us",
+    "text": "Find Us\n\n\nAddress Building 150, University of Florida, Gainesville, FL\n\n\nEmail contact@weecology.org"
+  },
+  {
+    "objectID": "products.html",
+    "href": "products.html",
+    "title": "Products",
+    "section": "",
+    "text": "Graves, S.J., R. Chowdhry, M. Zhou, I. Harmon, B. Weinstein, S.K.M. Ernest, A. Zare, E.P. White, S.A. Bohlman. 2025. Facilitating macrosystem biology with organismal‐scale airborne remote sensing: Challenges and opportunities. Functional Ecology. https://doi.org/10.1111/1365-2435.70083\nHarmon I., B.G. Weinstein, S.A. Bohlman, E.P. White, D.Z. Wang. 2024. A Neuro-Symbolic Framework for Tree Crown Delineation and Tree Species Classification. Remote Sensing 16:4365 https://doi.org/10.3390/rs16234365 [Code, Data]\nWeinstein, B.G., S. Marconi, A. Zare, S.A. Bohlman, A.Singh, S.J. Graves, L. Magee, D.J. Johnson, S. Record, V.E. Rubio, N.G. Swenson, P. Townsend, T.T. Veblen, R.A. Andrus, E.P. White. 2024. Individual tree crown maps for the National Ecological Observatory Network. PLOS Biology 22:e3002700 https://doi.org/10.1371/journal.pbio.3002700 [Data, Code, Website, Preprint]\nGraves, S.J., S. Marconi, D. Stewart, I. Harmon, B.G. Weinstein, Y. Kanazawa, V.M. Scholl, M.B. Joseph, J. McClinchy, L. Browne, M.K. Sullivan, S. Estrada-Villegas, E. Tusa, D.Z. Wang, A. Singh, S.A. Bohlman, A. Zare, E.P. White. 2023. Data science competition for cross-site delineation and classification of individual trees from airborne remote sensing data. PeerJ 11:e16578. https://doi.org/10.7717/peerj.16578 [Code, Data, Preprint]\nWeinstein, B.G., S. Marconi, S.J. Graves, A. Zare, A. Singh, S.A. Bohlman, L. Magee, D.J. Johnson, P.A. Townsend, and E.P. White. 2023. Capturing long-tailed individual tree diversity using an airborne multi-temporal hierarchical model. Remote Sensing in Ecology and Conservation 9:656-670 https://doi.org/10.1002/rse2.335. [Code, Data, Preprint]\nWeinstein, B.G., L. Garner, V.R. Saccomanno, A. Steinkraus, A. Ortega, K. Brush, G.M. Yenni, A.E. McKellar, R. Converse, C.D. Lippitt, A. Wegmann, N.D. Holmes, A.J. Edney, T. Hart, M.J. Jessopp, R.H. Clarke, D. Marchowski, H. Senyondo, R. Dotson, E.P. White, P. Frederick, S.K.M. Ernest. 2022. A general deep learning model for bird detection in high‐resolution airborne imagery. Ecological Applications: e2694 https://doi.org/10.1002/eap.2694 [OA version, Code, Data, Model, Preprint]\nHarmon, I., S. Marconi, B.G. Weinstein, S.J. Graves, D.Z. Wang, S.A. Bohlman, A. Zare, A. Singh, and E.P. White. 2022. Injecting Domain Knowledge Into Deep Neural Networks for Tree Crown Delineation. IEEE Transactions on Geoscience and Remote Sensing 60:1-19 https://doi.org/10.1109/TGRS.2022.3216622 [OA version, Preprint]\nMarconi, S., B.G. Weinstein, S. Zou, S.A. Bohlman, A. Zare, A. Singh, D. Stewart, I. Harmon, A. Steinkraus, and E.P. White. 2022. Continental-scale hyperspectral tree species classification in the United States National Ecological Observatory Network. Remote Sensing of Environment 282:113264 https://doi.org/10.1016/j.rse.2022.113264 [OA, Code, Data]\nStewart D., A. Zare, S. Marconi, B.G. Weinstein, E.P. White, S.J. Graves, S. Bohlman, A. Singh. 2021. Addressing annotation imprecision for tree crown delineation using the RandCrowns index. IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing 14:11229-11239 https://doi.org/10.1109/JSTARS.2021.3122345 [OA, Preprint]\nWeinstein, B.G., S.J. Graves, S. Marconi, A. Singh, A. Zare, D. Stewart, S.A. Bohlman, E.P. White. 2021. A benchmark dataset for individual tree crown delineation in co-registered airborne RGB, LiDAR and hyperspectral imagery from the National Ecological Observation Network. PLOS Computational Biology 17:e1009180 https://doi.org/10.1371/journal.pcbi.1009180 [OA, Code, Data (Benchmark), Data (Training), Preprint]\nMarconi, S. S.J. Graves, B.G. Weinstein, S. Bohlman, and E.P. White. 2021. Estimating individual level plant traits at scale. Ecological Applications 31:302300 https://doi.org/10.1002/eap.2300 [OA, Code, Data, Preprint]\nWeinstein, B.G., S. Marconi, S. Bohlman, A. Zare, A. Singh, S.J. Graves, E.P. White. 2021. A remote sensing derived data set of 100 million individual tree crowns for the National Ecological Observatory Network. eLife 10:62922 https://doi.org/10.7554/eLife.62922 [OA, Data, Preprint]]\nWeinstein, B.G., S. Marconi, M. Aubry-Kientz, G. Vincent, H. Senyondo, E.P. White. 2020. DeepForest: A Python package for RGB deep learning tree crown delineation. Methods in Ecology and Evolution 11:1743–1751. https://doi.org/10.1111/2041-210X.13472 [OA, Code, Preprint]\nWeinstein, B.G., S. Marconi, S.A. Bohlman, A. Zare, E.P. White. 2020. Cross-site learning in deep learning RGB tree crown detection. Ecological Informatics 56:101061. https://doi.org/10.1016/j.ecoinf.2020.101061 [OA, Website, Code, Preprint]\nWeinstein B., S. Marconi, S. Bohlman, A. Zare, E.P. White. 2019. Individual tree-crown detection in RGB imagery using self-supervised deep learning neural networks. Remote Sensing 11: 1309. https://doi.org/10.3390/rs11111309 [OA, Code, Preprint]\nMarconi, S., S.J. Graves, D. Gong, M. Shahriari Nia, M. Le Bras, B.J. Dorr, P. Fontana, J. Gearhart, C. Greenberg, D.J. Harris, S.A. Kumar, A. Nishant, J. Prarabdh, S.U. Rege, S.A. Bohlman, E.P. White, D.Z. Wang. 2019. A data science challenge for converting airborne remote sensing data into ecological information. PeerJ 6:e5843. https://doi.org/10.7717/peerj.5843 [OA, Website, Preprint]."
+  },
+  {
+    "objectID": "products.html#publications",
+    "href": "products.html#publications",
+    "title": "Products",
+    "section": "",
+    "text": "Graves, S.J., R. Chowdhry, M. Zhou, I. Harmon, B. Weinstein, S.K.M. Ernest, A. Zare, E.P. White, S.A. Bohlman. 2025. Facilitating macrosystem biology with organismal‐scale airborne remote sensing: Challenges and opportunities. Functional Ecology. https://doi.org/10.1111/1365-2435.70083\nHarmon I., B.G. Weinstein, S.A. Bohlman, E.P. White, D.Z. Wang. 2024. A Neuro-Symbolic Framework for Tree Crown Delineation and Tree Species Classification. Remote Sensing 16:4365 https://doi.org/10.3390/rs16234365 [Code, Data]\nWeinstein, B.G., S. Marconi, A. Zare, S.A. Bohlman, A.Singh, S.J. Graves, L. Magee, D.J. Johnson, S. Record, V.E. Rubio, N.G. Swenson, P. Townsend, T.T. Veblen, R.A. Andrus, E.P. White. 2024. Individual tree crown maps for the National Ecological Observatory Network. PLOS Biology 22:e3002700 https://doi.org/10.1371/journal.pbio.3002700 [Data, Code, Website, Preprint]\nGraves, S.J., S. Marconi, D. Stewart, I. Harmon, B.G. Weinstein, Y. Kanazawa, V.M. Scholl, M.B. Joseph, J. McClinchy, L. Browne, M.K. Sullivan, S. Estrada-Villegas, E. Tusa, D.Z. Wang, A. Singh, S.A. Bohlman, A. Zare, E.P. White. 2023. Data science competition for cross-site delineation and classification of individual trees from airborne remote sensing data. PeerJ 11:e16578. https://doi.org/10.7717/peerj.16578 [Code, Data, Preprint]\nWeinstein, B.G., S. Marconi, S.J. Graves, A. Zare, A. Singh, S.A. Bohlman, L. Magee, D.J. Johnson, P.A. Townsend, and E.P. White. 2023. Capturing long-tailed individual tree diversity using an airborne multi-temporal hierarchical model. Remote Sensing in Ecology and Conservation 9:656-670 https://doi.org/10.1002/rse2.335. [Code, Data, Preprint]\nWeinstein, B.G., L. Garner, V.R. Saccomanno, A. Steinkraus, A. Ortega, K. Brush, G.M. Yenni, A.E. McKellar, R. Converse, C.D. Lippitt, A. Wegmann, N.D. Holmes, A.J. Edney, T. Hart, M.J. Jessopp, R.H. Clarke, D. Marchowski, H. Senyondo, R. Dotson, E.P. White, P. Frederick, S.K.M. Ernest. 2022. A general deep learning model for bird detection in high‐resolution airborne imagery. Ecological Applications: e2694 https://doi.org/10.1002/eap.2694 [OA version, Code, Data, Model, Preprint]\nHarmon, I., S. Marconi, B.G. Weinstein, S.J. Graves, D.Z. Wang, S.A. Bohlman, A. Zare, A. Singh, and E.P. White. 2022. Injecting Domain Knowledge Into Deep Neural Networks for Tree Crown Delineation. IEEE Transactions on Geoscience and Remote Sensing 60:1-19 https://doi.org/10.1109/TGRS.2022.3216622 [OA version, Preprint]\nMarconi, S., B.G. Weinstein, S. Zou, S.A. Bohlman, A. Zare, A. Singh, D. Stewart, I. Harmon, A. Steinkraus, and E.P. White. 2022. Continental-scale hyperspectral tree species classification in the United States National Ecological Observatory Network. Remote Sensing of Environment 282:113264 https://doi.org/10.1016/j.rse.2022.113264 [OA, Code, Data]\nStewart D., A. Zare, S. Marconi, B.G. Weinstein, E.P. White, S.J. Graves, S. Bohlman, A. Singh. 2021. Addressing annotation imprecision for tree crown delineation using the RandCrowns index. IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing 14:11229-11239 https://doi.org/10.1109/JSTARS.2021.3122345 [OA, Preprint]\nWeinstein, B.G., S.J. Graves, S. Marconi, A. Singh, A. Zare, D. Stewart, S.A. Bohlman, E.P. White. 2021. A benchmark dataset for individual tree crown delineation in co-registered airborne RGB, LiDAR and hyperspectral imagery from the National Ecological Observation Network. PLOS Computational Biology 17:e1009180 https://doi.org/10.1371/journal.pcbi.1009180 [OA, Code, Data (Benchmark), Data (Training), Preprint]\nMarconi, S. S.J. Graves, B.G. Weinstein, S. Bohlman, and E.P. White. 2021. Estimating individual level plant traits at scale. Ecological Applications 31:302300 https://doi.org/10.1002/eap.2300 [OA, Code, Data, Preprint]\nWeinstein, B.G., S. Marconi, S. Bohlman, A. Zare, A. Singh, S.J. Graves, E.P. White. 2021. A remote sensing derived data set of 100 million individual tree crowns for the National Ecological Observatory Network. eLife 10:62922 https://doi.org/10.7554/eLife.62922 [OA, Data, Preprint]]\nWeinstein, B.G., S. Marconi, M. Aubry-Kientz, G. Vincent, H. Senyondo, E.P. White. 2020. DeepForest: A Python package for RGB deep learning tree crown delineation. Methods in Ecology and Evolution 11:1743–1751. https://doi.org/10.1111/2041-210X.13472 [OA, Code, Preprint]\nWeinstein, B.G., S. Marconi, S.A. Bohlman, A. Zare, E.P. White. 2020. Cross-site learning in deep learning RGB tree crown detection. Ecological Informatics 56:101061. https://doi.org/10.1016/j.ecoinf.2020.101061 [OA, Website, Code, Preprint]\nWeinstein B., S. Marconi, S. Bohlman, A. Zare, E.P. White. 2019. Individual tree-crown detection in RGB imagery using self-supervised deep learning neural networks. Remote Sensing 11: 1309. https://doi.org/10.3390/rs11111309 [OA, Code, Preprint]\nMarconi, S., S.J. Graves, D. Gong, M. Shahriari Nia, M. Le Bras, B.J. Dorr, P. Fontana, J. Gearhart, C. Greenberg, D.J. Harris, S.A. Kumar, A. Nishant, J. Prarabdh, S.U. Rege, S.A. Bohlman, E.P. White, D.Z. Wang. 2019. A data science challenge for converting airborne remote sensing data into ecological information. PeerJ 6:e5843. https://doi.org/10.7717/peerj.5843 [OA, Website, Preprint]."
+  },
+  {
+    "objectID": "products.html#websites",
+    "href": "products.html#websites",
+    "title": "Products",
+    "section": "Websites",
+    "text": "Websites\nWeb Visualization of the NEON Crowns data of 100 million individual tree crowns http://visualize.idtrees.org\n\n\n\nNEON Crowns web visualization\n\n\nDeepForest Tree Predictions Demo. http://tree.westus.cloudapp.azure.com/trees/"
+  },
+  {
+    "objectID": "products.html#software",
+    "href": "products.html#software",
+    "title": "Products",
+    "section": "Software",
+    "text": "Software\nDeepForest: Python Package for Tree Crown Detection in Airborne RGB imagery. [GitHub, Documentation, Demo Website]"
+  },
+  {
+    "objectID": "classification.html",
+    "href": "classification.html",
+    "title": "Species Classification Task",
+    "section": "",
+    "text": "Classification is a common data science problem that involves determining object membership in a set of categories. All remote sensing data may be useful for the classification task. LiDAR data provides information on the spatial variation in canopy height that may allow distinguishing species based on height, shape, or crown structure variability. Hyperspectral data allows development of spectral signatures to identify object categories and is likely the most useful remote sensing dataset for classification. RGB photographs provide visible-color spectral reflectance but at a fine spatial resolution (0.10 x 0.10 m as opposed to 1.0 x 1.0 m for the hyperspectral data), which may provide additional useful information for spectral separability of species classes.\nA large number of ecological, environmental, and conservation oriented questions depend on species identification. This includes efforts to conserve individual species, understand and maintain biodiversity, and incorporate the biosphere into global circulation models. Being able to describe the density and distribution of different species using remote sensing would allow these efforts to occur more rapidly and at larger scales than field sampling.\nThe goal of this task is to classify trees in remote sensing data to their taxonomic species. In addition to its utility for the domain, this task represents a challenging version of general classification problems because it involves classifying different species with very similar spectral signatures and categorizing data where some categories (species) have only small samples in the training set (i.e. rare species).\nTo make this task independent of delineation task, ITC delineations are provided. Participants will determine the probability that each ITC belongs to a species class. Since classification is at the level of the ITC, any pixel-level classification models must be upscaled to the crown.\nOne important criterion for evaluating a classification model is its ability to deal with species from outside the training set. Thus, we also evaluate participants’ classification models on their ability to correctly identify crowns to an “Other” class when they do not belong to any of the previously seen classes."
+  },
+  {
+    "objectID": "classification.html#data-split",
+    "href": "classification.html#data-split",
+    "title": "Species Classification Task",
+    "section": "Data split",
+    "text": "Data split\nThe data will be split into datasets for training to develop models and testing to evaluate model performance. In addition, since this competition will compare how well methods generalize to different forests, different data are provided for the OSBS, MLBS, and TALL sites."
+  },
+  {
+    "objectID": "classification.html#training-data",
+    "href": "classification.html#training-data",
+    "title": "Species Classification Task",
+    "section": "Training Data",
+    "text": "Training Data\nRemote sensing data, which includes the hyperspectral, LiDAR, and RGB photos, are provided for the training plots at the OSBS and MLBS sites. ITC data provided are spatial bounding boxes that define each ITC for all plots. Field data are provided for all ITCs. The field data provide the taxonomic species class for each ITC. The ITC and field data can be used in any way for developing delineation methods, whether that be directly for supervised methods, or indirectly by evaluating the output of unsupervised delineation method. Since the TALL site is used as a test of how models apply to untrained sites, no TALL data is provided in the training data. Participants can use the train data for self-evaluation of their methods."
+  },
+  {
+    "objectID": "classification.html#test-data",
+    "href": "classification.html#test-data",
+    "title": "Species Classification Task",
+    "section": "Test Data",
+    "text": "Test Data\nRemote sensing data are provided for the testing plots at the OSBS, MLBS, and TALL sites. The ITC bounding boxes that define the pixels to be classified are provided, but no field data are provided. Participants apply methods developed using the training data to the testing data."
+  },
+  {
+    "objectID": "classification.html#submission-data",
+    "href": "classification.html#submission-data",
+    "title": "Species Classification Task",
+    "section": "Submission Data",
+    "text": "Submission Data\nParticipants will submit taxonomic species predictions for ITCs in the test data. The predictions should be a probability from 0 to 100% that the crown belongs to the associated taxon ID.\nSubmissions will be a single .csv containing information on the crown ID and the taxonomic ID probabilities for each crown. The files should contain one row for each ITC crown ID and taxon ID combination (i.e., the number of rows should be equal to the number of ITCs in the testing data x the number of unique taxon IDs in the training data). The dictionary of taxonomic species classifications and their unique IDs will be provided.\nThe testing data contains classes that are not present in the training data. Therefore, participant submission data may include ITC labels that do not have a known taxonID class. When this occurs, participants should include the class prediction as “Other” so signify the class is unknown and not one of the classes included in the training data.\nSubmission fields:\n\nindvdID: the matching ID from the ITC data\ntaxonID: the predicted taxonomic code\nprobability: the probability that the crown belongs to the associated genus or species. The probabilities for a given ITC ID (including the “Other” category) will be normalized to sum to 1 if the submitted values do not already."
+  },
+  {
+    "objectID": "classification.html#performance-metrics",
+    "href": "classification.html#performance-metrics",
+    "title": "Species Classification Task",
+    "section": "Performance Metrics",
+    "text": "Performance Metrics\nThe primary metric for assessing species classification will be the macro F1 score:\nThis score is the product of the precision and recall scores for each class in the dataset. The score will weight each class equally regardless of the number of individuals in each class. This makes this score good for unbalanced datasets because it weights the performance on rare classes (species) equally.\nFor the site where no training data is provided, the primary comparisons will be made only on species that are in the training data for the other two sites. To assess models ability to identify unseen classes we will also compute a second macro F1 score with unseen classes designated as “other”.\n\nMacro F1 Score\nBoth of these F1 scores will be computed using the following sklearn function:\nsklearn.metrics.f1_score(y_true, y_pred, average='macro')\n\n\nCross-Entropy\nFor submissions that include probabilistic classification (i.e. a probability that each individual belongs to each class) we will assess model performance incorporating this uncertainty using cross-entropy. Average cross-entropy is defined as:\nThe δ(x, y) is a function that takes a value of 1 when x = y. This metric rewards participants for submitting well-calibrated probabilities that reflect their uncertainty about which crowns belong to which class. If the probability values do not sum to 1, they will be renormalized. Cross entropy scores will be computed using sklearn’s function as follows:\nsklearn.metrics.log_loss(y_true, y_pred, eps=1e-15, normalize=True)\n\n\nConfusion Matrix\nFinally, full confusion matrices will be calculated for each submission to allow for further analysis, discussion and comparison, particularly to identify classes that are commonly confused (e.g., species within a genus) across methods. Confusion matrices will be computed using sklearn’s function as follows:\nsklearn.metrics.confusion_matrix(y_true, y_pred)"
+  },
+  {
+    "objectID": "results-2020.html",
+    "href": "results-2020.html",
+    "title": "2020 Competition Results",
+    "section": "",
+    "text": "Thanks to all those who participated in this competition! This page contains a summary of the results for the IDTReeS 2020 competition for the delineation and classification tasks, and a list of teams. The 2020 competition ran from March to August 2020."
+  },
+  {
+    "objectID": "results-2020.html#delineation",
+    "href": "results-2020.html#delineation",
+    "title": "2020 Competition Results",
+    "section": "Delineation",
+    "text": "Delineation\nThe delineation task is to define the boundaries of individual tree crown objects (ITCs). Identifying the position and size of individual trees from remote sensing is useful for understanding forest structure and an important first step in species classification.\n\nEvaluation metrics\nIntersection over union (IoU) – the area of overlap between the ground-truth bounding box and predicted bounding box divided by the area of union. IoU was used because it is a common evaluation metric in delineation tasks because it is easy to measure and interpret.\nRand Index – The ratio of the true positive pairs and true negative pairs to the number of negative pairs. The Rand Index was used because the border of a crown is not precise. The score is less sensitive (than IoU) to minor differences in the delineation with a buffer area around the true delineation.\n\n\nTeam scores for the delineation task\n\n\n\nTeam\nMean IoU\nMean Rand Index\n\n\n\n\nFujitsu Satellite\n0.63\n0.86\n\n\nIntellisence_CAU\n0.36\n0.61\n\n\nINRAE-GIPSA\n0.18\n0.21\n\n\n\n\n\nDetails for each submission (listed alphabetically)\nTeams with an * have indicated they are interested in publishing their methods in a peer-reviewed scientific journal as part of a collective submission for this competition. The structure will follow the structure of the 2017 competition paper collection: https://peerj.com/collections/56-remotesensingcomp/.\nDelineations are boxes with a cyan line with partially transparent white fill. Field ITC delineations (ground truth) used to evaluate team delineations are boxes with a black line and no fill. One plot from each site is presented (from left to right: MLBS, OSBS, TALL)\nFujitsu Satellite team: Our approach is based on deep neural networks (SOTA detection and instance segmentation models, such as HTC and DetectoRS). We used CHM data to filter obvious false positive predictions. Data used: RGB, HSI, and CHM\n**INRAE-GIPSA team*:** We present an adaptive 3D mean shift (AMS3D) algorithm, whose parameters are estimated based on allometry equations for defining the ellipsoid crown shape model and deriving the kernel profile size. Data used: LiDAR point cloud\nIntellisence_CAU team: We use RGB images to train a Faster-RCNN detector. TTA is used to improve the results. Data used: RGB"
+  },
+  {
+    "objectID": "results-2020.html#classification",
+    "href": "results-2020.html#classification",
+    "title": "2020 Competition Results",
+    "section": "Classification",
+    "text": "Classification\nClassification is a common data science problem that involves determining object membership in a set of categories. Describing the density and distribution of different species using remote sensing would allow these efforts to occur more rapidly and at larger scales than field sampling.\n\nEvaluation metrics\nThere are many relevant ecological questions that warrant the use of multiple evaluation metrics, and at multiple levels of detail. We report scores for three different evaluation metrics and for 3 levels of evaluation. These evaluations consider test data from both sites that included training data (OSBS, MLBS) and novel sites with no training data provided (TALL).\nMacro F1: The F1 metric averaged across all classes equally. This metric was used because while the dataset contains highly imbalanced data (as is common in ecological datasets of species), there may be applications where all classes are of equal importance. Therefore, the method should not favor common classes over rare classes.\nWeighted F1: The F1 metric averaged across all classes and weighted by the number of samples in each class. This metric is used because the high imbalance in the data is a reflection of the distribution of species in the ecosystem, with some species being very common and others being rare. Therefore, it may be best for a method to favor the most common classes at the expense of the rare classes.\nCross-Entropy: A metric to compare two probability distributions. This metric was used because it rewards participants for submitting well-calibrated probabilities that accurately reflect their uncertainty about which crowns belong to which class. Capturing this uncertainty is useful when new classes are introduced.\n\n\nTeam scores for the classification task\nThis evaluation includes all crowns, does not group by genus, and contains many new classes (these classes were not known to participants). All teams except GatorSense had at least 2 evaluated pre-submissions. Bold text indicates top score for each metric.\n\n\n\nTeam\nMacro F1\nWeighted F1\nCross entropy\n\n\n\n\nFujitsu Satellite\n0.28\n0.45\n3.92\n\n\nIntellisence_CAU\n0.22\n0.39\n9.08\n\n\nMás JALApeñoS\n0.12\n0.33\n2.50\n\n\nJeepers Treepers\n0.07\n0.31\n11.62\n\n\nGatorSense\n0.09\n0.32\n24.38\n\n\n\n\n\nMethods for each submission (teams listed alphabetically)\nTeams with an * have indicated they are interested in publishing their methods in a peer-reviewed scientific journal as part of a collective submission for this competition. The structure will follow the structure of the 2017 competition paper collection: https://peerj.com/collections/56-remotesensingcomp/. The GatorSense team participated in the last competition and published a paper with their methods.\nFujitsu Satellite team: We used a 4 layer fully connected neural network to train a hyperspectral point classifier. This is used as a feature in a clustering algorithm. A tree level feature is obtained by the distribution of the point feature in the clusters. Then a fully connected NN classifier is used to make the final tree classification. Data used: HSI\nGatorSense team: We used Multiple Instance Learning with distribution (MILd) which aims to learn a Gaussian Mixture Model (GMM) distribution for each species class to capture the spectral variability. A soft classification is estimated for each testing ITC based on the votes from all pairwise classifiers. For some ITCs with almost the same votes on all species classes, these ITCs are predicted as ‘Other’. Data used: HSI\nIntellisence_CAU team: We used a 1dcnn applied to pixel values extracted from the hyperspectral data. To cope with the imbalanced data, the data was resampled by randomly selecting 400-600 samples per class. Outliers were removed using the CHM (mainly for the OSBS site). Data used: HSI and CHM\n**Jeepers Treepers team*:** We used a neural network to combine information from the RGB, hyperspectral, and lidar data. First, we generated rectangular RGB image chips for each crown and trained a convolutional neural network to generate a taxon ID probability vector for each crown. We concatenated this probability vector with the hyperspectral data extracted at crown centroids, and with pseudo-waveform data derived from the lidar point cloud. This concatenated feature vector was passed to a second neural network that learned to fuse the RGB, hyperspectral, and lidar data together. We trained this neural network to minimize a custom “soft F1” loss function, and then post-processed the uncertain predictions from the model by assigning nonzero probability to an “other” category. Data used: RGB, HSI, and LiDAR point cloud\n**Más JALApeñoS team*:** We transformed values of the hyperspectral remote sensing imagery (PCA) to predict species identification with a gradient boosting algorithm. Species with few individuals were grouped into an “other” category. Classification was done at the pixel-level then scaled to the crown-level. Data used: HSI and canopy height data for the ITCs that had corresponding field data"
+  },
+  {
+    "objectID": "results-2020.html#team-information",
+    "href": "results-2020.html#team-information",
+    "title": "2020 Competition Results",
+    "section": "Team information",
+    "text": "Team information\nFujitsu Satellite, Fujitsu Laboratories, Japan\nGatorSense, University of Florida, USA\nINRAE-GIPSA, University Grenoble Alpes, France – Eduardo Tusa (eduardo.tusa-jumbo@inrae.fr), Jean-Matthieu Monnet, Jean-Baptiste Barré, Mauro Dalla Mura and Jocelyn Chanussot\nIntellisence_CAU, China Agricultural University, China\nJeepers Treepers, University of Colorado Boulder, USA – Victoria Scholl, Joseph McGlinchy, and Max Joseph from the Earth Lab\nMás JALApeñoS, Yale University, USA – Luke Browne (lukembrowne @ gmail.com), Sergio Villegas Estrada, Jasmine Liu, Alexander Polussa, Megan Sullivan, Akshay Surendra"
+  },
+  {
+    "objectID": "competition.html",
+    "href": "competition.html",
+    "title": "Competition",
+    "section": "",
+    "text": "A data science competition to delineate and classify individual tree crowns in high-resolution remote sensing data.\nUnderstanding the number, size, and species of individual trees in forests is crucial to mitigating the effects of climate change, managing invasive species, and monitoring shifting land use on natural systems and human society. However, collecting data on individual trees in the field is expensive and time consuming, which limits the scales at which this crucial data is collected.\nRemotely sensed imagery from satellites, airplanes, and drones provide the potential to observe ecosystems at much larger scales than is possible using field data collection methods alone. And people from various fields and backgrounds (data and computer scientists, ecological remote sensing specialists, computational biologists) can advance this field more quickly than groups working on their own.\nYou are invited to participate in the IDTReeS 2020 Competition to advance and compare our methods for mapping individual trees. Enter your email to be notified of updates and keep reading below for more details."
+  },
+  {
+    "objectID": "competition.html#what-is-it",
+    "href": "competition.html#what-is-it",
+    "title": "Competition",
+    "section": "What is it?",
+    "text": "What is it?\n\nData science competition to develop and/or test algorithms on two tasks (1) delineation of tree crowns and (2) classification of their species identity on airborne remote sensing images\nParticipants can engage in one or both of the competition tasks\nUses 0.1 – 1 m resolution remote sensing data (RGB, lidar and hyperspectral) from three forest sites of the National Ecological Observatory Network (NEON; www.neonscience.org/data-collection/airborne-remote-sensing)\nAllows for cross-site testing to answer the question of; how well do algorithms developed at one site work at other sites?"
+  },
+  {
+    "objectID": "competition.html#what-do-i-have-to-do",
+    "href": "competition.html#what-do-i-have-to-do",
+    "title": "Competition",
+    "section": "What do I have to do?",
+    "text": "What do I have to do?\n\nOverall: based on training data from 2 sites, develop algorithms that can map tree crown boundaries and species identities from airborne image data at 3 NEON sites.\nCrown delineation task: training and output data are boundary boxes that delineate the boundaries of individual tree crowns\nSpecies classification task: training data are bounding boxes with species already identified. Output data will be classification of species on bounding boxes of unknown species identity\nCross-site comparison: performance will be tested on the same sites for which the training data are provided as well as one additional site from which none of the training data was provided\nOpportunity to publish results in a collection of papers from the competition (PeerJ Collection of papers)"
+  },
+  {
+    "objectID": "competition.html#results",
+    "href": "competition.html#results",
+    "title": "Competition",
+    "section": "2020 Results",
+    "text": "2020 Results\nThe 2020 competition was completed in August. The winning teams and methods have been announced on the 2020 results page. A collection of papers detailing the competition and the methods will be submitted to PeerJ in 2021. Check back for more updates on these manuscripts."
+  },
+  {
+    "objectID": "competition.html#ready-to-participate",
+    "href": "competition.html#ready-to-participate",
+    "title": "Competition",
+    "section": "Ready to participate?",
+    "text": "Ready to participate?\n\nEnter your email to register. New participants welcomed until the final submission date.\nRead the instructions and supplementary information\nDownload the latest version of the train and test data\nAs you develop your methods:\n\nSend us your questions using this form\nRead our responses to participant questions in the FAQ document\nSelf-evaluate on the training data using the evaluation code\n\nProvide your final submission by the submission deadline with this submission form"
+  },
+  {
+    "objectID": "competition.html#timeline",
+    "href": "competition.html#timeline",
+    "title": "Competition",
+    "section": "Timeline",
+    "text": "Timeline\nIn recognition that for many people, schedules, duties, and priorities have changed over the past few months, we have modified the timeline of this competition. The list below has our current dates for data release and deadlines. Additional updates will be announced on our email list.\n\nJune 1: test data released and submission process open for live evaluations\nAugust 1: deadline for participants to submit data for evaluation\nAugust 8: announcement of results/winner and organization of manuscript collection\nAugust 15: deadline for participants to sign up for manuscript submission"
+  },
+  {
+    "objectID": "competition.html#want-to-learn-more",
+    "href": "competition.html#want-to-learn-more",
+    "title": "Competition",
+    "section": "Want to learn more?",
+    "text": "Want to learn more?\nWe ran a similar competition in 2017. The results of the 2017 competition have now been published as a paper collection. The main results are described in the central paper and the details are available in papers by the participants in the collection. The main score comparisons for the primary tasks are listed on the 2017 results page."
+  }
+]

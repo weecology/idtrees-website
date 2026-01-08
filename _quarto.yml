@@ -1,0 +1,65 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "IDTReeS"
+  description: "Integrating Data science with Trees and Remote Sensing"
+  site-url: https://idtrees.org
+  favicon: images/favicon.png
+
+  navbar:
+    background: primary
+    search: true
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Competition"
+        menu:
+          - text: "Overview"
+            href: competition.qmd
+          - text: "Segmentation Task"
+            href: segmentation.qmd
+          - text: "Classification Task"
+            href: classification.qmd
+          - text: "2020 Results"
+            href: results-2020.qmd
+          - text: "2017 Results"
+            href: results-2017.qmd
+      - text: "Projects"
+        href: projects.qmd
+      - text: "Products"
+        href: products.qmd
+      - text: "About Us"
+        href: about.qmd
+    right:
+      - icon: github
+        href: https://github.com/weecology
+      - icon: twitter
+        href: https://twitter.com/weecology
+      - icon: envelope
+        href: mailto:contact@weecology.org
+
+  page-footer:
+    left: |
+      Copyright © 2021-2024 IDTReeS
+    center: |
+      Supported by the National Science Foundation grant 1926542
+    right: |
+      [Email](mailto:contact@weecology.org) |
+      [GitHub](https://github.com/weecology) |
+      [Twitter](https://twitter.com/weecology)
+
+format:
+  html:
+    theme:
+      light: [cosmo, custom.scss]
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    link-external-newwindow: true
+    link-external-icon: true
+    code-copy: true
+    code-fold: false
+
+editor: visual

@@ -1,0 +1,143 @@
+---
+title: "About Us"
+---
+
+Our interdisciplinary team has a range of expertise including remote sensing, computational ecology, forest ecology, data science and machine learning.
+
+---
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+![](images/team/alina-zare.png){fig-alt="Alina Zare" style="border-radius: 10px; width: 100%; max-width: 300px;"}
+
+## Alina Zare
+**Associate Professor**
+
+Alina Zare teaches and conducts research in the area of pattern recognition and machine learning at the University of Florida.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+![](images/team/dylan-stewart.png){fig-alt="Dylan Stewart" style="border-radius: 10px; width: 100%; max-width: 300px;"}
+
+## Dylan Stewart
+
+Dylan is a PhD student at the University of Florida supervised by Dr. Alina Zare interested in Machine Learning and Computer Vision.
+:::
+
+:::
+
+---
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+![](images/team/stephanie-bohlman.jpg){fig-alt="Stephanie Bohlman" style="border-radius: 10px; width: 100%; max-width: 300px;"}
+
+## Stephanie Bohlman
+**Associate Professor**
+
+Stephanie Bohlman is an associate professor in the School of Forest Resources and Conservation at the University of Florida. She teaches and conducts research on forest ecology and remote sensing.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+![](images/team/sarah-graves.jpg){fig-alt="Sarah Graves" style="border-radius: 10px; width: 100%; max-width: 300px;"}
+
+## Sarah Graves
+
+Sarah Graves manages a Master of Science Program in environmental remote sensing at the University of Wisconsin-Madison. Her Ph.D. was advised by Stephanie Bohlman.
+:::
+
+:::
+
+---
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+![](images/team/ethan-white.png){fig-alt="Ethan White" style="border-radius: 10px; width: 100%; max-width: 300px;"}
+
+## Ethan White
+**Associate Professor**
+
+Ethn White is an Associate Professor, Dept. Wildlife Ecology & Conservation, University of Florida. He is a cofounder of the WEecology lab, and is interested in data-intensive questions in ecology, using large ecological datasets, advanced statistical/machine learning methods, and theoretical modeling to understand ecological patterns.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+![](images/team/sergio-marconi.jpg){fig-alt="Sergio Marconi" style="border-radius: 10px; width: 100%; max-width: 300px;"}
+
+## Sergio Marconi
+
+Sergio Marconi is currently a PhD student in Interdisciplinary Ecology at University of Florida. He is interesting in predicting functional patterns of vegetation, and is advised by Dr White.
+:::
+
+:::
+
+---
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+![](images/team/ben-weinstein.jpg){fig-alt="Ben Weinstein" style="border-radius: 10px; width: 100%; max-width: 300px;"}
+
+## Ben Weinstein
+
+Ben Weinstein is a Postdoc at the WEecology lab. Ben works on converting remote sensing data into ecological information and integrating this information into large scale models.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+![](images/team/glenda-yenni.jpg){fig-alt="Glenda Yenni" style="border-radius: 10px; width: 100%; max-width: 300px;"}
+
+## Glenda Yenni
+**Project Manager**
+
+Glenda manages large collaborative projects for the WEecology lab.
+:::
+
+:::
+
+---
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+![](images/team/daisy-wang.jpg){fig-alt="Daisy Zhe Wang" style="border-radius: 10px; width: 100%; max-width: 300px;"}
+
+## Daisy Zhe Wang
+**Associate Professor**
+
+Daisy Zhe Wang is an Associate Professor in the CISE department at the University of Florida, and directs the Data Science Research lab.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+![](images/team/aditya-singh.png){fig-alt="Aditya Singh" style="border-radius: 10px; width: 100%; max-width: 300px;"}
+
+## Aditya Singh
+**Assistant Professor**
+
+Aditya Singh is an assistant professor of Remote Sensing in the Department of Agricultural and Biological Engineering at the University of Florida.
+:::
+
+:::
+
+---
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+![](images/team/hyun-choi.jpg){fig-alt="Hyun Choi" style="border-radius: 10px; width: 100%; max-width: 300px;"}
+
+## Hyun Choi
+
+Hyun Choi is a computer science undergraduate student at the Data Science Research Lab at University of Florida.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+![](images/team/ira-harmon.png){fig-alt="Ira Harmon" style="border-radius: 10px; width: 100%; max-width: 300px;"}
+
+## Ira Harmon
+
+Ira Harmon is a PhD student in computer science, interested in species classification on remote sensing data.
+:::
+
+:::
